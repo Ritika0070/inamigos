@@ -1,0 +1,186 @@
+/* ===========================
+   InAmigos Foundation — index.css
+   (Home Page Specific Styles)
+   =========================== */
+
+/* ── HERO SECTION ── */
+#hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 120px 7% 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #1A5C3A 0%, #2E8B57 60%, #4CAF82 100%);
+}
+
+.hero-bg-image {
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1593113598332-cd288d649433?w=1600&q=80') center / cover no-repeat;
+  opacity: 0.15;
+}
+
+.hero-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(26, 92, 58, 0.88) 45%, rgba(26, 92, 58, 0.3) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.hero-inner {
+  max-width: 620px;
+}
+
+/* Badge */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #B8E8CC;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 30px;
+  margin-bottom: 22px;
+}
+
+.hero-badge-dot {
+  font-size: 0.45rem;
+  color: #6EE7A0;
+}
+
+/* Heading */
+.hero-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.6rem, 5vw, 4rem);
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero-heading em {
+  color: #A8E6C1;
+}
+
+/* Subtext */
+.hero-subtext {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 300;
+  margin-bottom: 34px;
+  max-width: 500px;
+}
+
+/* CTA Buttons */
+.hero-cta-group {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.hero-btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  padding: 13px 28px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.hero-btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Stats Strip */
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 56px;
+  padding-top: 36px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.hero-stat-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #fff;
+}
+
+.hero-stat-label {
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.55);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-top: 4px;
+}
+
+/* ── QUICK INTRO SECTION ── */
+.intro-section {
+  background: #fff;
+  padding: 80px 7%;
+}
+
+.intro-grid {
+  align-items: center;
+  gap: 60px;
+}
+
+.intro-text p {
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.intro-text p:last-of-type {
+  margin-bottom: 28px;
+}
+
+.intro-btn-group {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.intro-image {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.intro-image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  border-radius: 16px;
+}
+
+/* ── PROJECT HIGHLIGHTS SECTION ── */
+.highlights-section {
+  background: var(--green-pale);
+  padding: 80px 7%;
+}
+
+.highlights-view-all {
+  text-align: center;
+  margin-top: 36px;
+}

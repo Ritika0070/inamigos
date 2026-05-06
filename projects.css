@@ -1,0 +1,110 @@
+/* ===========================
+   InAmigos Foundation — projects.css
+   (Projects Page Specific Styles)
+   =========================== */
+
+/* ── SHARED PROJECT SECTION LAYOUT ── */
+.project-section-white {
+  background: #fff;
+}
+
+.project-section-pale {
+  background: var(--green-pale);
+}
+
+.project-grid {
+  align-items: center;
+  gap: 60px;
+}
+
+/* ── PROJECT IMAGE ── */
+.project-image img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+/* ── PROJECT TEXT ── */
+.project-pill {
+  margin-bottom: 16px;
+  display: inline-block;
+}
+
+.project-text p {
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.project-text p:last-of-type {
+  margin-bottom: 24px;
+}
+
+/* ── SEVA STATS ── */
+.seva-stats {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.seva-stat-box {
+  background: var(--green-pale);
+  padding: 16px 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.seva-stat-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--green-dark);
+}
+
+.seva-stat-label {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* ── PRAKRITI STAT BOX ── */
+.prakriti-stat {
+  background: #fff;
+  padding: 18px 22px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  display: inline-block;
+}
+
+.prakriti-stat-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--green-dark);
+}
+
+.prakriti-stat-label {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* ── CTA STRIP ── */
+.projects-cta-strip {
+  background: var(--green-dark);
+  padding: 60px 7%;
+  text-align: center;
+}
+
+.projects-cta-strip h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.projects-cta-strip p {
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 28px;
+}

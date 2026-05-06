@@ -1,0 +1,124 @@
+/* ===========================
+   InAmigos Foundation — impact.css
+   (Impact Page Specific Styles)
+   =========================== */
+
+/* ── STATS GRID SECTION ── */
+.impact-stats-section {
+  background: #fff;
+}
+
+.stat-box {
+  background: var(--green-pale);
+  border-radius: 14px;
+  padding: 32px 22px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+.stat-emoji {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+.stat-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: var(--green-dark);
+}
+
+.stat-label {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* ── VISUAL IMPACT SECTION ── */
+.visual-impact-section {
+  background: var(--green-pale);
+}
+
+.visual-impact-grid {
+  align-items: stretch;
+  gap: 24px;
+}
+
+.visual-impact-image {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+.impact-list-box {
+  background: var(--green-dark);
+  border-radius: 16px;
+  padding: 40px 34px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.impact-list-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  color: #A8E6C1;
+  margin-bottom: 20px;
+}
+
+.impact-list {
+  list-style: none;
+  padding: 0;
+}
+
+.impact-list li {
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.82);
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.impact-list li:last-child {
+  border-bottom: none;
+}
+
+.impact-check {
+  color: #6EE7A0;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* ── PROJECT-WISE IMPACT SECTION ── */
+.project-impact-section {
+  background: #fff;
+}
+
+/* ── QUOTE STRIP ── */
+.impact-quote-strip {
+  background: var(--green-dark);
+  padding: 70px 7%;
+  text-align: center;
+}
+
+.impact-quote {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-style: italic;
+  color: #A8E6C1;
+  max-width: 700px;
+  margin: 0 auto 20px;
+  line-height: 1.5;
+}
+
+.impact-quote-author {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.88rem;
+  margin-bottom: 32px;
+}
